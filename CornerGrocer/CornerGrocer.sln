@@ -1,0 +1,21 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11000.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CornerGrocer", "CornerGrocer\CornerGrocer.vcxproj", "{5C1A7E3B-9D24-4F8A-B6E1-3A7C9D2E4F10}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5C1A7E3B-9D24-4F8A-B6E1-3A7C9D2E4F10}.Debug|x64.ActiveCfg = Debug|x64
+		{5C1A7E3B-9D24-4F8A-B6E1-3A7C9D2E4F10}.Debug|x64.Build.0 = Debug|x64
+		{5C1A7E3B-9D24-4F8A-B6E1-3A7C9D2E4F10}.Release|x64.ActiveCfg = Release|x64
+		{5C1A7E3B-9D24-4F8A-B6E1-3A7C9D2E4F10}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
